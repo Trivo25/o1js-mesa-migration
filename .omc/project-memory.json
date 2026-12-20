@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "lastScanned": 1780214942308,
-  "projectRoot": "/Users/trivo/Documents/GitHub/o1js-mesa-migration",
+  "lastScanned": 1787237808024,
+  "projectRoot": "/Users/trivo/GitHub/o1js-mesa-migration",
   "techStack": {
     "languages": [
       {
@@ -35,8 +35,9 @@
       "clean": "rm -rf dist",
       "run": "tsx",
       "setup-feepayers": "tsx setup-feepayers.ts",
-      "pre-hf": "tsx run-pre-hf.ts",
-      "post-hf": "tsx run-post-hf.ts"
+      "topup": "tsx topup-feepayers.ts",
+      "pre-hf": "tsc && node dist/run-pre-hf.js",
+      "post-hf": "tsc && node dist/run-post-hf.js"
     }
   },
   "conventions": {
@@ -59,11 +60,12 @@
     "contract-1": {
       "path": "contract-1",
       "purpose": null,
-      "fileCount": 4,
-      "lastAccessed": 1780214942264,
+      "fileCount": 5,
+      "lastAccessed": 1787237808014,
       "keyFiles": [
         "contract.ts",
         "deploy.ts",
+        "keys.json",
         "migrate-and-test.ts",
         "test-pre-hf.ts"
       ]
@@ -71,11 +73,12 @@
     "contract-2": {
       "path": "contract-2",
       "purpose": null,
-      "fileCount": 4,
-      "lastAccessed": 1780214942264,
+      "fileCount": 5,
+      "lastAccessed": 1787237808018,
       "keyFiles": [
         "contract.ts",
         "deploy.ts",
+        "keys.json",
         "migrate-and-test.ts",
         "test-pre-hf.ts"
       ]
@@ -83,11 +86,12 @@
     "contract-3": {
       "path": "contract-3",
       "purpose": null,
-      "fileCount": 4,
-      "lastAccessed": 1780214942264,
+      "fileCount": 5,
+      "lastAccessed": 1787237808018,
       "keyFiles": [
         "contract.ts",
         "deploy.ts",
+        "keys.json",
         "migrate-and-test.ts",
         "test-pre-hf.ts"
       ]
@@ -95,11 +99,12 @@
     "contract-4": {
       "path": "contract-4",
       "purpose": null,
-      "fileCount": 4,
-      "lastAccessed": 1780214942265,
+      "fileCount": 5,
+      "lastAccessed": 1787237808018,
       "keyFiles": [
         "contract.ts",
         "deploy.ts",
+        "keys.json",
         "migrate-and-test.ts",
         "test-pre-hf.ts"
       ]
@@ -107,11 +112,12 @@
     "contract-5": {
       "path": "contract-5",
       "purpose": null,
-      "fileCount": 4,
-      "lastAccessed": 1780214942271,
+      "fileCount": 5,
+      "lastAccessed": 1787237808018,
       "keyFiles": [
         "contract.ts",
         "deploy.ts",
+        "keys.json",
         "migrate-and-test.ts",
         "test-pre-hf.ts"
       ]
@@ -119,11 +125,12 @@
     "contract-6": {
       "path": "contract-6",
       "purpose": null,
-      "fileCount": 4,
-      "lastAccessed": 1780214942300,
+      "fileCount": 5,
+      "lastAccessed": 1787237808019,
       "keyFiles": [
         "contract.ts",
         "deploy.ts",
+        "keys.json",
         "migrate-and-test.ts",
         "test-pre-hf.ts"
       ]
@@ -131,11 +138,12 @@
     "contract-6b": {
       "path": "contract-6b",
       "purpose": null,
-      "fileCount": 4,
-      "lastAccessed": 1780214942300,
+      "fileCount": 5,
+      "lastAccessed": 1787237808019,
       "keyFiles": [
         "contract.ts",
         "deploy.ts",
+        "keys.json",
         "migrate-and-test.ts",
         "test-pre-hf.ts"
       ]
@@ -143,11 +151,12 @@
     "contract-7": {
       "path": "contract-7",
       "purpose": null,
-      "fileCount": 4,
-      "lastAccessed": 1780214942300,
+      "fileCount": 5,
+      "lastAccessed": 1787237808019,
       "keyFiles": [
         "contract.ts",
         "deploy.ts",
+        "keys.json",
         "migrate-and-test.ts",
         "test-pre-hf.ts"
       ]
@@ -155,11 +164,12 @@
     "contract-8": {
       "path": "contract-8",
       "purpose": null,
-      "fileCount": 4,
-      "lastAccessed": 1780214942300,
+      "fileCount": 5,
+      "lastAccessed": 1787237808020,
       "keyFiles": [
         "contract.ts",
         "deploy.ts",
+        "keys.json",
         "migrate-and-test.ts",
         "test-pre-hf.ts"
       ]
@@ -167,21 +177,47 @@
     "contract-9": {
       "path": "contract-9",
       "purpose": null,
-      "fileCount": 4,
-      "lastAccessed": 1780214942300,
+      "fileCount": 5,
+      "lastAccessed": 1787237808020,
       "keyFiles": [
         "contract.ts",
         "deploy.ts",
+        "keys.json",
         "migrate-and-test.ts",
         "test-pre-hf.ts"
+      ]
+    },
+    "dist": {
+      "path": "dist",
+      "purpose": "Distribution/build output",
+      "fileCount": 12,
+      "lastAccessed": 1787237808021,
+      "keyFiles": [
+        "run-post-hf.js",
+        "run-post-hf.js.map",
+        "run-pre-hf.js",
+        "run-pre-hf.js.map",
+        "runner-utils.js"
       ]
     }
   },
   "hotPaths": [
     {
+      "path": "runner-utils.ts",
+      "accessCount": 8,
+      "lastAccessed": 1780228467433,
+      "type": "file"
+    },
+    {
       "path": "setup-feepayers.ts",
       "accessCount": 6,
       "lastAccessed": 1780216043116,
+      "type": "file"
+    },
+    {
+      "path": "scan-archive.sh",
+      "accessCount": 6,
+      "lastAccessed": 1787062517033,
       "type": "file"
     },
     {
@@ -191,15 +227,27 @@
       "type": "file"
     },
     {
-      "path": "runner-utils.ts",
+      "path": "verify-migration.py",
+      "accessCount": 4,
+      "lastAccessed": 1780888572266,
+      "type": "file"
+    },
+    {
+      "path": "run-pre-hf.ts",
       "accessCount": 3,
-      "lastAccessed": 1780221625451,
+      "lastAccessed": 1780225958529,
       "type": "file"
     },
     {
       "path": "package.json",
+      "accessCount": 3,
+      "lastAccessed": 1780288135609,
+      "type": "file"
+    },
+    {
+      "path": "run-post-hf.ts",
       "accessCount": 2,
-      "lastAccessed": 1780221640706,
+      "lastAccessed": 1780225967584,
       "type": "file"
     },
     {
@@ -215,12 +263,6 @@
       "type": "file"
     },
     {
-      "path": "run-pre-hf.ts",
-      "accessCount": 1,
-      "lastAccessed": 1780221364418,
-      "type": "file"
-    },
-    {
       "path": "contract-1/deploy.ts",
       "accessCount": 1,
       "lastAccessed": 1780221396813,
@@ -230,6 +272,60 @@
       "path": "contract-1/test-pre-hf.ts",
       "accessCount": 1,
       "lastAccessed": 1780225094284,
+      "type": "file"
+    },
+    {
+      "path": "contract-7/contract.ts",
+      "accessCount": 1,
+      "lastAccessed": 1780287867263,
+      "type": "file"
+    },
+    {
+      "path": "contract-7/test-pre-hf.ts",
+      "accessCount": 1,
+      "lastAccessed": 1780287867421,
+      "type": "file"
+    },
+    {
+      "path": "topup-feepayers.ts",
+      "accessCount": 1,
+      "lastAccessed": 1780288128642,
+      "type": "file"
+    },
+    {
+      "path": "contract-1/migrate-and-test.ts",
+      "accessCount": 1,
+      "lastAccessed": 1780289842536,
+      "type": "file"
+    },
+    {
+      "path": "contract-2/migrate-and-test.ts",
+      "accessCount": 1,
+      "lastAccessed": 1780885786267,
+      "type": "file"
+    },
+    {
+      "path": "contract-2/contract.ts",
+      "accessCount": 1,
+      "lastAccessed": 1780885786727,
+      "type": "file"
+    },
+    {
+      "path": "contract-9/migrate-and-test.ts",
+      "accessCount": 1,
+      "lastAccessed": 1780885786969,
+      "type": "file"
+    },
+    {
+      "path": "pre-hf-o1js-2.9.0.log",
+      "accessCount": 1,
+      "lastAccessed": 1784824976950,
+      "type": "file"
+    },
+    {
+      "path": "post-hf-o1js-3.x.log",
+      "accessCount": 1,
+      "lastAccessed": 1784824977339,
       "type": "file"
     }
   ],

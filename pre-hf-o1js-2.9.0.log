@@ -1,0 +1,493 @@
+
+> zkapp-upgrade-tests@0.1.0 pre-hf
+> tsc && node dist/run-pre-hf.js
+
+=== Phase 1a: Deploying all contracts ===
+
+[contract-1] Network configured: https://plain-1-graphql.mesa-rc.minaprotocol.com/graphql
+[contract-1] Fee payer: B62qnsYU7zBcQZLNBAPYG2VveirbxAZQyR9KQ3o96Mz2U7ZqMLH9MmC
+[contract-1] zkApp address: B62qipkxfv6gCf9Fy7yYgvNYCrSDkQBR5QSNn6iJm6idnwQE7FGzD68
+[contract-1] Compiling DefaultPermsZkApp...
+[contract-5] Network configured: https://plain-1-graphql.mesa-rc.minaprotocol.com/graphql
+[contract-4] Network configured: https://plain-1-graphql.mesa-rc.minaprotocol.com/graphql
+[contract-4] Fee payer: B62qqENoL4nJTjn7kNPvogXsCcVkCUue6o1nceAo3GjL6herKUZKG5N
+[contract-5] Fee payer: B62qkrcTtFNaabU7AkkpzNyGu15Vu6PNkYrabjhPYjy6Vft9UTL3viX
+[contract-4] zkApp address: B62qjeifx9QjY7aBGeSwZAuE4X735R97iLB8vuTHRWWctrtFssdF3uW
+[contract-5] zkApp address: B62qnv2vyqaR5rNhpPmUgbndbBgKmr6J62RySBdszhFuECVskk5EZm3
+[contract-5] Compiling LockedPermsZkApp...
+[contract-4] Compiling AccessProofZkApp...
+[contract-2] Network configured: https://plain-1-graphql.mesa-rc.minaprotocol.com/graphql
+[contract-2] Fee payer: B62qqSfUnt1Qid2JoDjfn29Cp1Ct5xjtKzAX7EVJejhndjzqdM3DtFR
+[contract-3] Network configured: https://plain-1-graphql.mesa-rc.minaprotocol.com/graphql
+[contract-2] zkApp address: B62qk8dauQDb8foitLksoGYYTKpugpYefNMajkb8A5Bn1ByKqoJ7n8c
+[contract-2] Compiling LockedVkZkApp...
+[contract-3] Fee payer: B62qkAQNrCW6cVfnqYPbBtxAyCKpCcWZpiwczuxfq5qt7nLqSgZGiTt
+[contract-3] zkApp address: B62qiit2A9BCxgbKVS9GNeyBBd7XoPwnzTUYG4Lgpu4CYM8KVpUEu4U
+[contract-3] Compiling ProofUpgradeableZkApp...
+[contract-8] Network configured: https://plain-1-graphql.mesa-rc.minaprotocol.com/graphql
+[contract-8] Fee payer: B62qody8Cd1mrf9THemYK635eG3F8pVcXuT5qCTMfhNsfpHPP8ermxW
+[contract-8] zkApp address: B62qjp8QvECv5WMdCDoLuzGU9unSWDNmQeN1RYzvAoftMTsQ7C5qLp5
+[contract-8] Compiling ProofOrSigZkApp...
+[contract-6] Network configured: https://plain-1-graphql.mesa-rc.minaprotocol.com/graphql
+[contract-6] Fee payer: B62qk8ybvFANYctA2FwK1EXAkttYgbUyuQYb6GSH84dJK8HfpJxXDGb
+[contract-6b] Network configured: https://plain-1-graphql.mesa-rc.minaprotocol.com/graphql
+[contract-6] zkApp address: B62qn9BVvL31CFd9upwjkUwrM1ZZ16iX81GePihCu6o9wxigK7B65p6
+[contract-6] Compiling FullyLockedZkApp...
+[contract-6b] Fee payer: B62qjibdipdFkyiXwVvzkxMKYas3bD9gQdEh6aTp8ETc1EcBFxxnpdg
+[contract-6b] zkApp address: B62qpYkWJVrA27eh5pEqxVPhydLK1AZxeRkVvNE5Gx4vCCFmxg5ES1a
+[contract-6b] Compiling AccessImpossibleZkApp...
+[contract-9] Network configured: https://plain-1-graphql.mesa-rc.minaprotocol.com/graphql
+[contract-9] Fee payer: B62qkP5j1LhS8BasyUNYgUEQqpGowe1QELvhaYA738o4yWEckDD5L9H
+[contract-9] zkApp address: B62qmban2RmqxC2nRHeDgLYT16B1vXDShmXHFtq5uARqBn3XxSD6dQG
+[contract-9] Generating 32 test leaves...
+[contract-7] Network configured: https://plain-1-graphql.mesa-rc.minaprotocol.com/graphql
+[contract-7] Fee payer: B62qrLhSADiVcDkkUGDaZiZvek5NByNbNmuVEdrqRKgqxdMNJN1mvkk
+[contract-7] zkApp address: B62qmGW3fqkTbT3wdZGQdMnCZWzR1toQrYeUFhNbBwVtoSNn5UUMSxS
+[contract-7] Compiling LockedTokenContract...
+[contract-9] Initial off-chain root: 26297883889168285527680478815955753846324177911234861094034663097246536333242
+[contract-9] Compiling MerkleRootZkApp...
+[contract-6b] Compilation complete.
+[contract-6b] Fetching fee payer account...
+[contract-2] Compilation complete.
+[contract-2] Fetching fee payer account...
+[contract-4] Compilation complete.
+[contract-4] Fetching fee payer account...
+[contract-8] Compilation complete.
+[contract-8] Fetching fee payer account...
+[contract-1] Compilation complete.
+[contract-1] Fetching fee payer account...
+[contract-6b] Deploying...
+[contract-2] Deploying...
+[contract-5] Compilation complete.
+[contract-5] Fetching fee payer account...
+[contract-3] Compilation complete.
+[contract-3] Fetching fee payer account...
+[contract-6b] Sending transaction...
+[contract-2] Sending transaction...
+[contract-6] Compilation complete.
+[contract-6] Fetching fee payer account...
+[contract-6b] Transaction sent. Hash: 5JtvMRaoXXhUqqHgJDBDNEHfF1dvkJ4n9ftr5Cd1nZBEvFYqe7eC
+[contract-6b] Waiting for transaction inclusion in a block...
+[contract-2] Transaction sent. Hash: 5JtouXq27uo436cTgxX8CwDBcFcubpVfdtFUg5gESZjG8nugCu2g
+[contract-2] Waiting for transaction inclusion in a block...
+[contract-5] Deploying...
+[contract-3] Deploying...
+[contract-9] Compilation complete.
+[contract-9] Fetching fee payer account...
+[contract-6] Deploying...
+[contract-8] Deploying...
+[contract-5] Sending transaction...
+[contract-3] Sending transaction...
+[contract-9] Deploying...
+[contract-3] Transaction sent. Hash: 5JuFmFM9wS1KAMVRhB9WvUQmjfHrkSCfUMuSBRn9hYA1Tn3TihAV
+[contract-3] Waiting for transaction inclusion in a block...
+[contract-4] Deploying...
+[contract-1] Deploying...
+[contract-5] Transaction sent. Hash: 5Jv16Eh13PHPMPG2KaGDqwYAyZBikV1RrexxiSR5NDcmU8AAs5aq
+[contract-5] Waiting for transaction inclusion in a block...
+[contract-6] Sending transaction...
+[contract-8] Sending transaction...
+[contract-9] Sending transaction...
+[contract-6] Transaction sent. Hash: 5JtZHgWqJLdgwzzpxUXt9SGjPwCETN9RnH1cMnM6z43MGQB2raAn
+[contract-6] Waiting for transaction inclusion in a block...
+[contract-8] Transaction sent. Hash: 5JuXCg7YhuWGqXtJ7eS3Xw73Kx85P3ZDELv7dwvhAcTwQxZnJrs9
+[contract-8] Waiting for transaction inclusion in a block...
+[contract-9] Transaction sent. Hash: 5JuMmN1vtnAbzhforSevSoDttRGMagAjQeQNHPGpMb4fTgKsRzgH
+[contract-9] Waiting for transaction inclusion in a block...
+[contract-1] Sending transaction...
+[contract-4] Sending transaction...
+[contract-4] Transaction sent. Hash: 5JtgnJz5PCjfi7nnhTLN5L5stn6NBh2yq8ApuA4w7kW6ZUnMeEGk
+[contract-4] Waiting for transaction inclusion in a block...
+[contract-1] Transaction sent. Hash: 5JvHzrCAK5RCYzkY2sdeoCJ26FcMcm6np19sGa2xT6j3q5bdoV3F
+[contract-1] Waiting for transaction inclusion in a block...
+[contract-7] Compilation complete.
+[contract-7] Fetching fee payer account...
+[contract-7] Deploying...
+[contract-7] Sending transaction...
+[contract-7] Transaction sent. Hash: 5JtymheuV4TxqJR7pv4tyzZ8DxP66um5BfhaAps9pVZrC2p1FaQh
+[contract-7] Waiting for transaction inclusion in a block...
+[contract-6b] Transaction included.
+[contract-6b] Keys saved to /Users/trivo/GitHub/o1js-mesa-migration/dist/contract-6b/keys.json
+[contract-6b] Deployment complete!
+[contract-6b] zkApp address: B62qpYkWJVrA27eh5pEqxVPhydLK1AZxeRkVvNE5Gx4vCCFmxg5ES1a
+[contract-2] Transaction included.
+[contract-2] Keys saved to /Users/trivo/GitHub/o1js-mesa-migration/dist/contract-2/keys.json
+[contract-2] Deployment complete!
+[contract-2] zkApp address: B62qk8dauQDb8foitLksoGYYTKpugpYefNMajkb8A5Bn1ByKqoJ7n8c
+[contract-8] Transaction included.
+[contract-8] Keys saved to /Users/trivo/GitHub/o1js-mesa-migration/dist/contract-8/keys.json
+[contract-8] Deployment complete!
+[contract-8] zkApp address: B62qjp8QvECv5WMdCDoLuzGU9unSWDNmQeN1RYzvAoftMTsQ7C5qLp5
+[contract-5] Transaction included.
+[contract-5] Keys saved to /Users/trivo/GitHub/o1js-mesa-migration/dist/contract-5/keys.json
+[contract-5] Deployment complete!
+[contract-5] zkApp address: B62qnv2vyqaR5rNhpPmUgbndbBgKmr6J62RySBdszhFuECVskk5EZm3
+[contract-6] Transaction included.
+[contract-6] Keys saved to /Users/trivo/GitHub/o1js-mesa-migration/dist/contract-6/keys.json
+[contract-6] Deployment complete!
+[contract-6] zkApp address: B62qn9BVvL31CFd9upwjkUwrM1ZZ16iX81GePihCu6o9wxigK7B65p6
+[contract-4] Transaction included.
+[contract-4] Keys saved to /Users/trivo/GitHub/o1js-mesa-migration/dist/contract-4/keys.json
+[contract-4] Deployment complete!
+[contract-4] zkApp address: B62qjeifx9QjY7aBGeSwZAuE4X735R97iLB8vuTHRWWctrtFssdF3uW
+[contract-3] Transaction included.
+[contract-3] Keys saved to /Users/trivo/GitHub/o1js-mesa-migration/dist/contract-3/keys.json
+[contract-3] Deployment complete!
+[contract-3] zkApp address: B62qiit2A9BCxgbKVS9GNeyBBd7XoPwnzTUYG4Lgpu4CYM8KVpUEu4U
+[contract-1] Transaction included.
+[contract-1] Keys saved to /Users/trivo/GitHub/o1js-mesa-migration/dist/contract-1/keys.json
+[contract-1] Deployment complete!
+[contract-1] zkApp address: B62qipkxfv6gCf9Fy7yYgvNYCrSDkQBR5QSNn6iJm6idnwQE7FGzD68
+[contract-7] Transaction included.
+[contract-7] Keys saved to /Users/trivo/GitHub/o1js-mesa-migration/dist/contract-7/keys.json
+[contract-7] Deployment complete!
+[contract-7] zkApp address: B62qmGW3fqkTbT3wdZGQdMnCZWzR1toQrYeUFhNbBwVtoSNn5UUMSxS
+[contract-9] Transaction included.
+[contract-9] Setting initial root on-chain...
+[contract-9] Sending transaction...
+[contract-9] Transaction sent. Hash: 5Ju6LYKYxwJapgNDZx6fFgkXvn1PgCDAosxbZUB89EEKFLt3WcAU
+[contract-9] Waiting for transaction inclusion in a block...
+[contract-9] Transaction included.
+[contract-9] On-chain root: 26297883889168285527680478815955753846324177911234861094034663097246536333242
+[contract-9] Merkle data saved to /Users/trivo/GitHub/o1js-mesa-migration/dist/contract-9/merkle-data.json
+[contract-9] Keys saved to /Users/trivo/GitHub/o1js-mesa-migration/dist/contract-9/keys.json
+[contract-9] Deployment complete!
+[contract-9] zkApp address: B62qmban2RmqxC2nRHeDgLYT16B1vXDShmXHFtq5uARqBn3XxSD6dQG
+
+10/10 contracts deployed.
+
+=== Phase 1b: Running pre-hardfork tests ===
+
+[contract-5] Network configured: https://plain-1-graphql.mesa-rc.minaprotocol.com/graphql
+[contract-5] Loaded keys from /Users/trivo/GitHub/o1js-mesa-migration/dist/contract-5/keys.json
+[contract-5]   zkApp address: B62qnv2vyqaR5rNhpPmUgbndbBgKmr6J62RySBdszhFuECVskk5EZm3
+[contract-5]   verification key hash: 800272354306469068035717897503019827754147305329983543315178843803345826732
+[contract-5] Compiling LockedPermsZkApp...
+[contract-8] Network configured: https://plain-1-graphql.mesa-rc.minaprotocol.com/graphql
+[contract-8] Loaded keys from /Users/trivo/GitHub/o1js-mesa-migration/dist/contract-8/keys.json
+[contract-8]   zkApp address: B62qjp8QvECv5WMdCDoLuzGU9unSWDNmQeN1RYzvAoftMTsQ7C5qLp5
+[contract-8]   verification key hash: 855346102346571169285094206808420352680498624286504643570519726118867429724
+[contract-8] Compiling ProofOrSigZkApp...
+[contract-2] Network configured: https://plain-1-graphql.mesa-rc.minaprotocol.com/graphql
+[contract-2] Loaded keys from /Users/trivo/GitHub/o1js-mesa-migration/dist/contract-2/keys.json
+[contract-2]   zkApp address: B62qk8dauQDb8foitLksoGYYTKpugpYefNMajkb8A5Bn1ByKqoJ7n8c
+[contract-2]   verification key hash: 800272354306469068035717897503019827754147305329983543315178843803345826732
+[contract-2] Compiling LockedVkZkApp...
+[contract-3] Network configured: https://plain-1-graphql.mesa-rc.minaprotocol.com/graphql
+[contract-3] Loaded keys from /Users/trivo/GitHub/o1js-mesa-migration/dist/contract-3/keys.json
+[contract-3]   zkApp address: B62qiit2A9BCxgbKVS9GNeyBBd7XoPwnzTUYG4Lgpu4CYM8KVpUEu4U
+[contract-3]   verification key hash: 800272354306469068035717897503019827754147305329983543315178843803345826732
+[contract-6b] Network configured: https://plain-1-graphql.mesa-rc.minaprotocol.com/graphql
+[contract-3] Compiling ProofUpgradeableZkApp...
+[contract-6b] Loaded keys from /Users/trivo/GitHub/o1js-mesa-migration/dist/contract-6b/keys.json
+[contract-6b]   zkApp address: B62qpYkWJVrA27eh5pEqxVPhydLK1AZxeRkVvNE5Gx4vCCFmxg5ES1a
+[contract-6b]   verification key hash: 855346102346571169285094206808420352680498624286504643570519726118867429724
+[contract-6b] Compiling AccessImpossibleZkApp...
+[contract-4] Network configured: https://plain-1-graphql.mesa-rc.minaprotocol.com/graphql
+[contract-4] Loaded keys from /Users/trivo/GitHub/o1js-mesa-migration/dist/contract-4/keys.json
+[contract-4]   zkApp address: B62qjeifx9QjY7aBGeSwZAuE4X735R97iLB8vuTHRWWctrtFssdF3uW
+[contract-4]   verification key hash: 800272354306469068035717897503019827754147305329983543315178843803345826732
+[contract-9] Network configured: https://plain-1-graphql.mesa-rc.minaprotocol.com/graphql
+[contract-9] Loaded keys from /Users/trivo/GitHub/o1js-mesa-migration/dist/contract-9/keys.json
+[contract-9]   zkApp address: B62qmban2RmqxC2nRHeDgLYT16B1vXDShmXHFtq5uARqBn3XxSD6dQG
+[contract-9]   verification key hash: 25860752645521714008497735413453940021675329646961384920443466037368410797805
+[contract-4] Compiling AccessProofZkApp...
+[contract-6] Network configured: https://plain-1-graphql.mesa-rc.minaprotocol.com/graphql
+[contract-6] Loaded keys from /Users/trivo/GitHub/o1js-mesa-migration/dist/contract-6/keys.json
+[contract-6]   zkApp address: B62qn9BVvL31CFd9upwjkUwrM1ZZ16iX81GePihCu6o9wxigK7B65p6
+[contract-6]   verification key hash: 22028076428358090921401495962191578383327901381736529926241074495516822600597
+[contract-6] Compiling FullyLockedZkApp...
+[contract-7] Network configured: https://plain-1-graphql.mesa-rc.minaprotocol.com/graphql
+[contract-7] Loaded keys from /Users/trivo/GitHub/o1js-mesa-migration/dist/contract-7/keys.json
+[contract-7]   zkApp address: B62qmGW3fqkTbT3wdZGQdMnCZWzR1toQrYeUFhNbBwVtoSNn5UUMSxS
+[contract-7]   verification key hash: 22221432308528864135219815515667086495957735457357316942189185420966192717101
+[contract-7] Compiling LockedTokenContract...
+[contract-1] Network configured: https://plain-1-graphql.mesa-rc.minaprotocol.com/graphql
+[contract-1] Loaded keys from /Users/trivo/GitHub/o1js-mesa-migration/dist/contract-1/keys.json
+[contract-1]   zkApp address: B62qipkxfv6gCf9Fy7yYgvNYCrSDkQBR5QSNn6iJm6idnwQE7FGzD68
+[contract-1]   verification key hash: 15670557484843736861968236307017505243436159474706125828983167824126410152644
+[contract-1] Compiling DefaultPermsZkApp...
+[contract-9] Rebuilt off-chain root: 26297883889168285527680478815955753846324177911234861094034663097246536333242
+[contract-9] Compiling MerkleRootZkApp...
+[contract-1] Compilation complete.
+[contract-1] Fetching zkApp account...
+[contract-8] Compilation complete.
+[contract-8] Fetching zkApp account...
+[contract-6b] Compilation complete.
+[contract-6b] === Test: method call blocked by access: impossible (expecting failure) ===
+[contract-5] Compilation complete.
+[contract-5] Fetching zkApp account...
+[contract-3] Compilation complete.
+[contract-3] Fetching zkApp account...
+[contract-4] Compilation complete.
+[contract-4] Fetching zkApp account...
+[contract-2] Compilation complete.
+[contract-2] Fetching zkApp account...
+[contract-9] Compilation complete.
+[contract-9] Fetching zkApp account...
+[contract-6] Compilation complete.
+[contract-6] Fetching zkApp account...
+[contract-1] State before update: 1
+[contract-1] Calling update(42)...
+[contract-8] x before: 1
+[contract-8] State verified (x=1).
+[contract-8] Calling update(42)...
+[contract-5] Counter before: 0
+[contract-5] Marker: 42
+[contract-5] Marker value verified (42).
+[contract-5] Calling increment()...
+[contract-2] Counter before: 0
+[contract-2] Marker: 42
+[contract-2] Marker value verified (42).
+[contract-2] Calling increment()...
+[contract-4] Counter before: 0
+[contract-4] Marker: 42
+[contract-4] Marker value verified (42).
+[contract-4] Calling increment()...
+[contract-3] Counter before: 0
+[contract-3] Marker: 42
+[contract-3] Marker value verified (42).
+[contract-3] Calling increment()...
+[contract-9] On-chain root:  26297883889168285527680478815955753846324177911234861094034663097246536333242
+[contract-9] Off-chain root: 26297883889168285527680478815955753846324177911234861094034663097246536333242
+[contract-9] On-chain and off-chain roots match.
+[contract-9] Updating leaf 3 via witness/proof...
+[contract-6] Counter before: 0
+[contract-6] Marker: 99
+[contract-6] Extra: 123
+[contract-6] State values verified (marker=99, extra=123).
+[contract-6] Calling increment() (emits event)...
+[contract-7] Compilation complete.
+[contract-7] Fetching zkApp account...
+[contract-7] Total supply: 1000
+[contract-7] Total supply verified (1000).
+[contract-7] Minting 500 tokens to sender...
+[contract-5] Sending transaction...
+[contract-6b] Sending transaction...
+[contract-3] Sending transaction...
+[contract-2] Sending transaction...
+[contract-4] Sending transaction...
+[contract-8] Sending transaction...
+[contract-6] Sending transaction...
+[contract-1] Sending transaction...
+[contract-5] Transaction sent. Hash: 5JtdB9qFd6zgUrnCWGTEANbamzRDTWPZeAszZErXEXeXDkz882CK
+[contract-5] Waiting for transaction inclusion in a block...
+[contract-7] Sending transaction...
+[contract-9] Sending transaction...
+[contract-6b] Transaction sent. Hash: 5JtkPGBVMVjGQuL4zZ7UsLdwvRzrc8NgwkRDHXuNrwuuQYnxVY6y
+[contract-6b] Waiting for transaction inclusion in a block...
+[contract-3] Transaction sent. Hash: 5JuNLzuUWk9zeorLaYYZFYZg51r44P8cDByk6c4kK8CPDdvWj7Qy
+[contract-3] Waiting for transaction inclusion in a block...
+[contract-2] Transaction sent. Hash: 5JuHiFZ7PLMfPoYaa2Us7bSjfvbwf8oPCyRiveCJuCf4QJgtpiAr
+[contract-2] Waiting for transaction inclusion in a block...
+[contract-4] Transaction sent. Hash: 5Jtb41N7VeMDw9MLyeooVM2SLh94HaFKgfsXh63dUsYGXyxcvWer
+[contract-4] Waiting for transaction inclusion in a block...
+[contract-1] Transaction sent. Hash: 5JtYq2LKrfe1aXK9Xf6RTf33sgq3fWPvjf1FbgjS8uyYEWTrYbXD
+[contract-1] Waiting for transaction inclusion in a block...
+[contract-8] Transaction sent. Hash: 5JuBikA5YktECpxpuskKRBGX4t2aHc6fct4LjmxVsPNhnppBhNRY
+[contract-8] Waiting for transaction inclusion in a block...
+[contract-6] Transaction sent. Hash: 5Jv18HNbPo3zjZDUbTaPWybYH4LtHXxqDiwRWcjgwWykP8EXvsFn
+[contract-6] Waiting for transaction inclusion in a block...
+[contract-7] Transaction sent. Hash: 5JurUUX7gEQ7JzeEqFf8TNf6e8EHdu9SMLBBi4QADNkRHry1eYc6
+[contract-7] Waiting for transaction inclusion in a block...
+[contract-9] Transaction sent. Hash: 5JuV5BxyXfm3gsR8LsHLNAQkyoRjiyHq93ke4jrx73ds7fTGGhBB
+[contract-9] Waiting for transaction inclusion in a block...
+[contract-5] Transaction included.
+[contract-5] Fetching updated account...
+[contract-6b] Expected failure: Transaction failed with errors:
+[contract-6b] [[["Update_not_permitted_access"]]]
+[contract-6b] Method call correctly rejected (access: impossible).
+[contract-6b] === Test: VK upgrade via signature (expecting failure) ===
+[contract-5] Counter after: 1
+[contract-5] Marker after: 42
+[contract-5] Counter incremented, marker preserved.
+[contract-5] === Test: VK upgrade via signature (expecting failure) ===
+[contract-3] Transaction included.
+[contract-3] Fetching updated account...
+[contract-2] Transaction included.
+[contract-2] Fetching updated account...
+[contract-5] Sending transaction...
+[contract-6b] Sending transaction...
+[contract-3] Counter after: 1
+[contract-3] Marker after: 42
+[contract-3] Counter incremented, marker preserved.
+[contract-3] === Test: VK upgrade via signature (expecting failure) ===
+[contract-5] Transaction sent. Hash: 5JuJwS84ED2zXNtBtjvtG8XiAie1eRB8jCFbKcjzDpTuSDEaDMbS
+[contract-5] Waiting for transaction inclusion in a block...
+[contract-6b] Transaction sent. Hash: 5JtY8Zi7nUTKfyyQnvcNYQSc8jPYMVGm4bi27saWqyqa9oZyr37Y
+[contract-6b] Waiting for transaction inclusion in a block...
+[contract-7] Transaction included.
+[contract-7] Fetching updated account...
+[contract-6] Transaction included.
+[contract-6] Fetching updated account...
+[contract-8] Transaction included.
+[contract-8] Fetching updated account...
+[contract-2] Counter after: 1
+[contract-2] Marker after: 42
+[contract-2] Counter incremented, marker preserved.
+[contract-2] === Test: VK upgrade via signature (expecting failure) ===
+[contract-3] Sending transaction...
+[contract-4] Transaction included.
+[contract-4] Fetching updated account...
+[contract-1] Transaction included.
+[contract-1] Fetching updated account...
+[contract-9] Transaction included.
+[contract-7] Total supply after mint: 1500
+[contract-7] Total supply updated correctly (1500).
+[contract-7] === Test: VK upgrade via signature (expecting failure) ===
+[contract-3] Transaction sent. Hash: 5Jv5D5AAUdJUz6Urc4GAXCGtsD75RRZqSmdUKpVuagM5SEeEXZx2
+[contract-3] Waiting for transaction inclusion in a block...
+[contract-6] Counter after: 1
+[contract-6] Counter incremented.
+[contract-6] Calling dispatchAction(7)...
+[contract-2] Sending transaction...
+[contract-8] x after: 42
+[contract-8] State updated correctly.
+[contract-8] === Test: VK upgrade via signature (expecting failure) ===
+[contract-7] Sending transaction...
+[contract-2] Transaction sent. Hash: 5JvMM3WeQEcAERHkpga55n3o9Myz5AXgYVLdDVfTygN1wrxAp3YF
+[contract-2] Waiting for transaction inclusion in a block...
+[contract-4] Counter after: 1
+[contract-4] Marker after: 42
+[contract-4] Counter incremented, marker preserved.
+[contract-4] === Test: editState via signature blocked by access: proof (expecting failure) ===
+[contract-9] On-chain root after update:  18169764752655391954158769042255677442201196079056213191152520022694797390040
+[contract-9] Off-chain root after update: 18169764752655391954158769042255677442201196079056213191152520022694797390040
+[contract-9] Updated merkle data saved to /Users/trivo/GitHub/o1js-mesa-migration/dist/contract-9/merkle-data.json
+[contract-9] Pre-hardfork test passed! Merkle root updated successfully.
+[contract-1] State after update: 42
+[contract-1] Pre-hardfork test passed! State updated successfully.
+[contract-7] Transaction sent. Hash: 5Jus5wbUvvVd3H2pfvYjfW5aH5zmguC1E6gNXSqcuffFf7zf7sau
+[contract-7] Waiting for transaction inclusion in a block...
+[contract-8] Sending transaction...
+[contract-4] Sending transaction...
+[contract-8] Transaction sent. Hash: 5JtyALgoMnk6TYzntviW564YRkno3CqMuM63shtfAWJU1NcUpAJ1
+[contract-8] Waiting for transaction inclusion in a block...
+[contract-4] Transaction sent. Hash: 5JtdTdaQG1LWA1jtNRDkWvLVpYjjn4E3ndSPvKQTg8fmzzRou6m6
+[contract-4] Waiting for transaction inclusion in a block...
+[contract-6] Sending transaction...
+[contract-6] Transaction sent. Hash: 5JuppaBLfCUwwusJJumq3UjfTPiMsaAxKr92gecgT9cRLSCAmECQ
+[contract-6] Waiting for transaction inclusion in a block...
+[contract-5] Expected failure: Transaction failed with errors:
+[contract-5] [[["Update_not_permitted_verification_key"]]]
+[contract-5] VK change via signature correctly rejected (impossibleDuringCurrentVersion).
+[contract-5] === Test: VK upgrade via proof (expecting failure) ===
+[contract-6b] Expected failure: Transaction failed with errors:
+[contract-6b] [[["Update_not_permitted_verification_key","Update_not_permitted_access"]]]
+[contract-6b] VK change via signature correctly rejected (access: impossible).
+[contract-6b] Pre-hardfork test passed! Account is permanently locked as expected.
+[contract-3] Expected failure: Transaction failed with errors:
+[contract-3] [[["Update_not_permitted_verification_key"]]]
+[contract-3] VK change via signature correctly rejected (proofDuringCurrentVersion).
+[contract-3] === Test: VK upgrade via proof (expecting success) ===
+[contract-2] Expected failure: Transaction failed with errors:
+[contract-2] [[["Update_not_permitted_verification_key"]]]
+[contract-2] VK change via signature correctly rejected (impossibleDuringCurrentVersion).
+[contract-2] === Test: VK upgrade via proof (expecting failure) ===
+[contract-8] Expected failure: Transaction failed with errors:
+[contract-8] [[["Update_not_permitted_verification_key"]]]
+[contract-8] VK change via signature correctly rejected.
+[contract-8] VK change via signature failed (proofOrSignature disallows it).
+[contract-8] === Test: VK upgrade via proof (expecting success) ===
+[contract-7] Expected failure: Transaction failed with errors:
+[contract-7] [[["Update_not_permitted_verification_key"]]]
+[contract-7] VK change via signature correctly rejected (impossibleDuringCurrentVersion).
+[contract-7] === Test: VK upgrade via proof (expecting failure) ===
+[contract-4] Expected failure: Transaction failed with errors:
+[contract-4] [[["Update_not_permitted_access"]]]
+[contract-4] State edit via signature correctly rejected (access: proof blocks non-proof interactions).
+[contract-4] === Test: VK upgrade via signature (expecting failure) ===
+[contract-4] Sending transaction...
+[contract-4] Transaction sent. Hash: 5JtcTwBsmW5HRbVeEVkjk3w5Q143CJYGz8dvRNLqArphwtxQrW1S
+[contract-4] Waiting for transaction inclusion in a block...
+[contract-6] Transaction included.
+[contract-6] Action dispatched.
+[contract-6] === Test: VK upgrade via signature (expecting failure) ===
+[contract-6] Sending transaction...
+[contract-5] Sending transaction...
+[contract-6] Transaction sent. Hash: 5JutETtervPUb1HhBovVuBDcPaoHGC7o1CTaWyfp6rvQuHyvhDUE
+[contract-6] Waiting for transaction inclusion in a block...
+[contract-5] Transaction sent. Hash: 5JuQgFqP6AmjrNoKQTBgnpbG954sYFC1XWgaRbnuePt1ehrPamSy
+[contract-5] Waiting for transaction inclusion in a block...
+[contract-3] Sending transaction...
+[contract-2] Sending transaction...
+[contract-8] Sending transaction...
+[contract-7] Sending transaction...
+[contract-3] Transaction sent. Hash: 5Ju5AyTXUY8ZefJT8wi8ygNnVhnPbojm774YGFxrs165FdxJfjCc
+[contract-3] Waiting for transaction inclusion in a block...
+[contract-2] Transaction sent. Hash: 5JtvRLEvVAELg2GuawEziWuDrCG5duCbkkPDpYMrotNx9stHWh6D
+[contract-2] Waiting for transaction inclusion in a block...
+[contract-8] Transaction sent. Hash: 5JuezwPhqW5HQ82c7Ww9c5Kyp8UHk2jEppimPWMPKujHJ8eign2k
+[contract-8] Waiting for transaction inclusion in a block...
+[contract-7] Transaction sent. Hash: 5JtteBfiJtGymtmPVQwsFb6JiBneqPS3d7Mad5xCvhDvJ9E47iXg
+[contract-7] Waiting for transaction inclusion in a block...
+[contract-6] Expected failure: Transaction failed with errors:
+[contract-6] [[["Update_not_permitted_verification_key","Update_not_permitted_access"]]]
+[contract-6] VK change via signature correctly rejected.
+[contract-6] === Test: VK upgrade via proof (expecting failure) ===
+[contract-4] Expected failure: Transaction failed with errors:
+[contract-4] [[["Update_not_permitted_verification_key","Update_not_permitted_access"]]]
+[contract-4] VK change via signature correctly rejected (impossibleDuringCurrentVersion + access: proof).
+[contract-4] === Test: VK upgrade via proof (expecting failure) ===
+[contract-3] Transaction included.
+[contract-3] VK change via proof succeeded (proofDuringCurrentVersion allows proof).
+[contract-3] Pre-hardfork test passed!
+[contract-5] Expected failure: Transaction failed with errors:
+[contract-5] [[["Update_not_permitted_verification_key"]]]
+[contract-5] VK change via proof correctly rejected (impossibleDuringCurrentVersion).
+[contract-5] Pre-hardfork test passed!
+[contract-2] Expected failure: Transaction failed with errors:
+[contract-2] [[["Update_not_permitted_verification_key"]]]
+[contract-2] VK change via proof correctly rejected (impossibleDuringCurrentVersion).
+[contract-2] Pre-hardfork test passed!
+[contract-8] Transaction included.
+[contract-8] VK change via proof succeeded (proofOrSignature allows it).
+[contract-8] Pre-hardfork test passed!
+[contract-7] Expected failure: Transaction failed with errors:
+[contract-7] [[["Update_not_permitted_verification_key"]]]
+[contract-7] VK change via proof correctly rejected (impossibleDuringCurrentVersion).
+[contract-7] Pre-hardfork test passed!
+[contract-6] Sending transaction...
+[contract-4] Sending transaction...
+[contract-6] Transaction sent. Hash: 5JtqSZm6vpawb8Dsvis5K233ju4LcgNNG8MHgUsX5rhf9X9jSTC3
+[contract-6] Waiting for transaction inclusion in a block...
+[contract-4] Transaction sent. Hash: 5JuzQ4D5wwWgYn1Bu9CgBaVNc4wo177fPFm2LThS7EWqs6dE5WCM
+[contract-4] Waiting for transaction inclusion in a block...
+[contract-4] Expected failure: Transaction failed with errors:
+[contract-4] [[["Update_not_permitted_verification_key"]]]
+[contract-4] VK change via proof correctly rejected (impossibleDuringCurrentVersion).
+[contract-4] Pre-hardfork test passed!
+[contract-6] Expected failure: Transaction failed with errors:
+[contract-6] [[["Update_not_permitted_verification_key"]]]
+[contract-6] VK change via proof correctly rejected (impossibleDuringCurrentVersion).
+[contract-6] Pre-hardfork test passed!
+
+============================================================
+  RESULTS
+============================================================
+
+  Contract      Phase             Status
+  ----------------------------------------
+  contract-6b   deploy            PASS
+  contract-2    deploy            PASS
+  contract-8    deploy            PASS
+  contract-5    deploy            PASS
+  contract-6    deploy            PASS
+  contract-4    deploy            PASS
+  contract-3    deploy            PASS
+  contract-1    deploy            PASS
+  contract-7    deploy            PASS
+  contract-9    deploy            PASS
+  contract-9    test-pre-hf       PASS
+  contract-1    test-pre-hf       PASS
+  contract-6b   test-pre-hf       PASS
+  contract-3    test-pre-hf       PASS
+  contract-5    test-pre-hf       PASS
+  contract-2    test-pre-hf       PASS
+  contract-8    test-pre-hf       PASS
+  contract-7    test-pre-hf       PASS
+  contract-4    test-pre-hf       PASS
+  contract-6    test-pre-hf       PASS
+
+  20 passed, 0 failed
+

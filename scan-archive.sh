@@ -1,12 +1,12 @@
 #!/usr/bin/env bash
-# Find all zkApp commands paid by a given fee payer on the mesa-mut archive node.
+# Find all zkApp commands paid by a given fee payer on the devnet archive node.
 # Usage: ./scan-archive.sh <feePayerB62> [startHeight] [pages]
 #
 # Uses inBestChain (NOT canonical) so the most recent ~290 blocks — which are not
 # yet finalized/canonical — are still included. With canonical:true you miss any
 # tx from roughly the last day.
 set -euo pipefail
-ARCHIVE=https://archive-node-api.mesa-mut.minaprotocol.com/
+ARCHIVE=https://devnet-archive-node-api.gcp.o1test.net/
 FP="$1"
 TOP="${2:-}"
 PAGES="${3:-20}"

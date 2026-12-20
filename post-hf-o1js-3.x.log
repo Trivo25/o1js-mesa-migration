@@ -1,0 +1,419 @@
+
+> zkapp-upgrade-tests@0.1.0 post-hf
+> tsc && node dist/run-post-hf.js
+
+=== Phase 3: Post-hardfork migration tests ===
+
+[contract-3] Network configured: https://plain-1-graphql.mesa-rc.minaprotocol.com/graphql
+[contract-3] Loaded keys from /Users/trivo/GitHub/o1js-mesa-migration/dist/contract-3/keys.json
+[contract-3]   zkApp address: B62qiit2A9BCxgbKVS9GNeyBBd7XoPwnzTUYG4Lgpu4CYM8KVpUEu4U
+[contract-3]   verification key hash: 800272354306469068035717897503019827754147305329983543315178843803345826732
+[contract-7] Network configured: https://plain-1-graphql.mesa-rc.minaprotocol.com/graphql
+[contract-7] Loaded keys from /Users/trivo/GitHub/o1js-mesa-migration/dist/contract-7/keys.json
+[contract-7]   zkApp address: B62qmGW3fqkTbT3wdZGQdMnCZWzR1toQrYeUFhNbBwVtoSNn5UUMSxS
+[contract-7]   verification key hash: 22221432308528864135219815515667086495957735457357316942189185420966192717101
+[contract-3] Compiling ProofUpgradeableZkApp with new o1js...
+[contract-7] Compiling LockedTokenContract with new o1js...
+[contract-2] Network configured: https://plain-1-graphql.mesa-rc.minaprotocol.com/graphql
+[contract-5] Network configured: https://plain-1-graphql.mesa-rc.minaprotocol.com/graphql
+[contract-5] Loaded keys from /Users/trivo/GitHub/o1js-mesa-migration/dist/contract-5/keys.json
+[contract-5]   zkApp address: B62qnv2vyqaR5rNhpPmUgbndbBgKmr6J62RySBdszhFuECVskk5EZm3
+[contract-5]   verification key hash: 800272354306469068035717897503019827754147305329983543315178843803345826732
+[contract-4] Network configured: https://plain-1-graphql.mesa-rc.minaprotocol.com/graphql
+[contract-2] Loaded keys from /Users/trivo/GitHub/o1js-mesa-migration/dist/contract-2/keys.json
+[contract-2]   zkApp address: B62qk8dauQDb8foitLksoGYYTKpugpYefNMajkb8A5Bn1ByKqoJ7n8c
+[contract-2]   verification key hash: 800272354306469068035717897503019827754147305329983543315178843803345826732
+[contract-5] Compiling LockedPermsZkApp with new o1js...
+[contract-6b] Network configured: https://plain-1-graphql.mesa-rc.minaprotocol.com/graphql
+[contract-4] Loaded keys from /Users/trivo/GitHub/o1js-mesa-migration/dist/contract-4/keys.json
+[contract-4]   zkApp address: B62qjeifx9QjY7aBGeSwZAuE4X735R97iLB8vuTHRWWctrtFssdF3uW
+[contract-4]   verification key hash: 800272354306469068035717897503019827754147305329983543315178843803345826732
+[contract-8] Network configured: https://plain-1-graphql.mesa-rc.minaprotocol.com/graphql
+[contract-2] Compiling LockedVkZkApp with new o1js...
+[contract-4] Compiling AccessProofZkApp with new o1js...
+[contract-6b] Loaded keys from /Users/trivo/GitHub/o1js-mesa-migration/dist/contract-6b/keys.json
+[contract-6b]   zkApp address: B62qpYkWJVrA27eh5pEqxVPhydLK1AZxeRkVvNE5Gx4vCCFmxg5ES1a
+[contract-6b]   verification key hash: 855346102346571169285094206808420352680498624286504643570519726118867429724
+[contract-8] Loaded keys from /Users/trivo/GitHub/o1js-mesa-migration/dist/contract-8/keys.json
+[contract-8]   zkApp address: B62qjp8QvECv5WMdCDoLuzGU9unSWDNmQeN1RYzvAoftMTsQ7C5qLp5
+[contract-8]   verification key hash: 855346102346571169285094206808420352680498624286504643570519726118867429724
+[contract-8] Compiling ProofOrSigZkApp with new o1js...
+[contract-6b] Compiling AccessImpossibleZkApp with new o1js...
+[contract-6] Network configured: https://plain-1-graphql.mesa-rc.minaprotocol.com/graphql
+[contract-1] Network configured: https://plain-1-graphql.mesa-rc.minaprotocol.com/graphql
+[contract-6] Loaded keys from /Users/trivo/GitHub/o1js-mesa-migration/dist/contract-6/keys.json
+[contract-6]   zkApp address: B62qn9BVvL31CFd9upwjkUwrM1ZZ16iX81GePihCu6o9wxigK7B65p6
+[contract-6]   verification key hash: 22028076428358090921401495962191578383327901381736529926241074495516822600597
+[contract-1] Loaded keys from /Users/trivo/GitHub/o1js-mesa-migration/dist/contract-1/keys.json
+[contract-1]   zkApp address: B62qipkxfv6gCf9Fy7yYgvNYCrSDkQBR5QSNn6iJm6idnwQE7FGzD68
+[contract-1]   verification key hash: 15670557484843736861968236307017505243436159474706125828983167824126410152644
+[contract-6] Compiling FullyLockedZkApp with new o1js...
+[contract-1] Compiling DefaultPermsZkApp with new o1js...
+[contract-9] Network configured: https://plain-1-graphql.mesa-rc.minaprotocol.com/graphql
+[contract-9] Loaded keys from /Users/trivo/GitHub/o1js-mesa-migration/dist/contract-9/keys.json
+[contract-9]   zkApp address: B62qmban2RmqxC2nRHeDgLYT16B1vXDShmXHFtq5uARqBn3XxSD6dQG
+[contract-9]   verification key hash: 25860752645521714008497735413453940021675329646961384920443466037368410797805
+[contract-9] Rebuilt off-chain root: 18169764752655391954158769042255677442201196079056213191152520022694797390040
+[contract-9] Compiling MerkleRootZkApp with new o1js...
+[contract-1] Compilation complete.
+[contract-1] Pre-HF verification key hash:  15670557484843736861968236307017505243436159474706125828983167824126410152644
+[contract-1] Post-HF verification key hash: 3065118855769471899373470193663670348024559886076414146920423032179324652330
+[contract-1] Verification key changed as expected.
+[contract-1] Fetching zkApp account...
+[contract-2] Compilation complete.
+[contract-2] Pre-HF verification key hash:  800272354306469068035717897503019827754147305329983543315178843803345826732
+[contract-2] Post-HF verification key hash: 23272901797950620095655907206324416074871787549392948459372769261569148561385
+[contract-2] Verification key changed as expected.
+[contract-2] Fetching zkApp account...
+[contract-1] State before migration: 42
+[contract-1] === Step 1: Pre-upgrade interaction (expecting failure) ===
+[contract-2] Counter before migration: 1
+[contract-2] Marker before migration: 42
+[contract-2] === Step 1: Pre-upgrade interaction (expecting failure) ===
+[contract-6b] Compilation complete.
+[contract-6b] Pre-HF verification key hash:  855346102346571169285094206808420352680498624286504643570519726118867429724
+[contract-6b] Post-HF verification key hash: 8258027480290197447303207480851964714699099207489783893245913792239673222081
+[contract-6b] Verification key changed as expected.
+[contract-6b] Fetching zkApp account...
+[contract-6b] === Step 1: VK upgrade via signature (expecting failure — access: impossible has no fallback) ===
+[contract-6b] Sending transaction...
+[contract-6b] Transaction sent. Hash: 5Jtnbbd4pCASmurU23PTd8acpkfbotoNhqS6BFzckEEKbzir9BcD
+[contract-6b] Waiting for transaction inclusion in a block...
+[contract-6] Compilation complete.
+[contract-6] Pre-HF verification key hash:  22028076428358090921401495962191578383327901381736529926241074495516822600597
+[contract-6] Post-HF verification key hash: 20519408317084954625296287076480976819018434128432490692667909301763961512778
+[contract-6] Verification key changed as expected.
+[contract-6] Fetching zkApp account...
+[contract-4] Compilation complete.
+[contract-4] Pre-HF verification key hash:  800272354306469068035717897503019827754147305329983543315178843803345826732
+[contract-4] Post-HF verification key hash: 23272901797950620095655907206324416074871787549392948459372769261569148561385
+[contract-4] Verification key changed as expected.
+[contract-4] Fetching zkApp account...
+[contract-3] Compilation complete.
+[contract-3] Pre-HF verification key hash:  800272354306469068035717897503019827754147305329983543315178843803345826732
+[contract-3] Post-HF verification key hash: 23272901797950620095655907206324416074871787549392948459372769261569148561385
+[contract-3] Verification key changed as expected.
+[contract-3] Fetching zkApp account...
+[contract-5] Compilation complete.
+[contract-5] Pre-HF verification key hash:  800272354306469068035717897503019827754147305329983543315178843803345826732
+[contract-5] Post-HF verification key hash: 23272901797950620095655907206324416074871787549392948459372769261569148561385
+[contract-5] Verification key changed as expected.
+[contract-5] Fetching zkApp account...
+[contract-9] Compilation complete.
+[contract-9] Pre-HF verification key hash:  25860752645521714008497735413453940021675329646961384920443466037368410797805
+[contract-9] Post-HF verification key hash: 820509453802971008403684604082128408139332801203497726187042116863214867537
+[contract-9] Verification key changed as expected.
+[contract-9] === Step 0: Verifying on-chain root matches rebuilt tree ===
+[contract-8] Compilation complete.
+[contract-8] Pre-HF verification key hash:  855346102346571169285094206808420352680498624286504643570519726118867429724
+[contract-8] Post-HF verification key hash: 8258027480290197447303207480851964714699099207489783893245913792239673222081
+[contract-8] Verification key changed as expected.
+[contract-8] Fetching zkApp account...
+[contract-3] Counter before migration: 1
+[contract-3] Marker before migration: 42
+[contract-3] === Step 1: Pre-upgrade interaction (expecting failure) ===
+[contract-4] Counter before migration: 1
+[contract-4] Marker before migration: 42
+[contract-4] === Step 1: Pre-upgrade interaction (expecting failure) ===
+[contract-6] Counter before migration: 1
+[contract-6] Marker before migration: 99
+[contract-6] Extra before migration: 123
+[contract-6] === Step 1: Pre-upgrade interaction (expecting failure) ===
+[contract-5] Counter before migration: 1
+[contract-5] Marker before migration: 42
+[contract-5] === Step 1: Pre-upgrade interaction (expecting failure) ===
+[contract-9] On-chain root:  18169764752655391954158769042255677442201196079056213191152520022694797390040
+[contract-9] Off-chain root: 18169764752655391954158769042255677442201196079056213191152520022694797390040
+[contract-9] On-chain and off-chain roots match.
+[contract-9] === Step 1: Pre-upgrade interaction (expecting failure) ===
+[contract-8] x before migration: 42
+[contract-8] === Step 1: Pre-upgrade interaction (expecting failure) ===
+[contract-1] Sending transaction...
+[contract-1] Expected failure: Transaction failed with errors:
+[contract-1] - {"statusCode":200,"statusText":"Couldn't send zkApp command: (invalid (Invalid_proof (Pickles.verify dlog_check)))"}
+[contract-1] Pre-upgrade interaction correctly rejected.
+[contract-1] === Step 2: Upgrading verification key ===
+[contract-2] Sending transaction...
+[contract-2] Expected failure: Transaction failed with errors:
+[contract-2] - {"statusCode":200,"statusText":"Couldn't send zkApp command: (invalid (Invalid_proof (Pickles.verify dlog_check)))"}
+[contract-2] Pre-upgrade interaction correctly rejected.
+[contract-2] === Step 2: Upgrading verification key ===
+[contract-1] Sending transaction...
+[contract-1] Transaction sent. Hash: 5Jv7hKGK1Qz94neHcuNh7qqsWSKpJfKrL4cFx2mdcrYyWGAHBbb6
+[contract-1] Waiting for transaction inclusion in a block...
+[contract-2] Sending transaction...
+[contract-2] Transaction sent. Hash: 5JtxuU86tVjGzyHhZFi4ASndgK6YfX38LYM3p9AgPt5RZMmVphau
+[contract-2] Waiting for transaction inclusion in a block...
+[contract-7] Compilation complete.
+[contract-7] Pre-HF verification key hash:  22221432308528864135219815515667086495957735457357316942189185420966192717101
+[contract-7] Post-HF verification key hash: 28944731209493945555981965779790713250054592632383989846225456853672712455429
+[contract-7] Verification key changed as expected.
+[contract-7] Fetching zkApp account...
+[contract-7] Total supply before migration: 1500
+[contract-7] === Step 1: Pre-upgrade interaction (expecting failure) ===
+[contract-6] Sending transaction...
+[contract-5] Sending transaction...
+[contract-6] Expected failure: Transaction failed with errors:
+[contract-6] - {"statusCode":200,"statusText":"Couldn't send zkApp command: (invalid (Invalid_proof (Pickles.verify dlog_check)))"}
+[contract-6] Pre-upgrade interaction correctly rejected.
+[contract-6] === Step 2: Upgrading verification key ===
+[contract-9] Sending transaction...
+[contract-3] Sending transaction...
+[contract-4] Sending transaction...
+[contract-5] Expected failure: Transaction failed with errors:
+[contract-5] - {"statusCode":200,"statusText":"Couldn't send zkApp command: (invalid (Invalid_proof (Pickles.verify dlog_check)))"}
+[contract-5] Pre-upgrade interaction correctly rejected.
+[contract-5] === Step 2: Upgrading verification key ===
+[contract-9] Expected failure: Transaction failed with errors:
+[contract-9] - {"statusCode":200,"statusText":"Couldn't send zkApp command: (invalid (Invalid_proof (Pickles.verify dlog_check)))"}
+[contract-9] Pre-upgrade interaction correctly rejected.
+[contract-9] === Step 2: Upgrading verification key ===
+[contract-6] Sending transaction...
+[contract-3] Expected failure: Transaction failed with errors:
+[contract-3] - {"statusCode":200,"statusText":"Couldn't send zkApp command: (invalid (Invalid_proof (Pickles.verify dlog_check)))"}
+[contract-3] Pre-upgrade interaction correctly rejected.
+[contract-3] === Step 2: Upgrading verification key ===
+[contract-8] Sending transaction...
+[contract-6] Transaction sent. Hash: 5JtpVEGRr6HgfPqJSmve4d9fe5sH1sgQLnbhN482Z8pxqwYGFJ86
+[contract-6] Waiting for transaction inclusion in a block...
+[contract-4] Expected failure: Transaction failed with errors:
+[contract-4] - {"statusCode":200,"statusText":"Couldn't send zkApp command: (invalid (Invalid_proof (Pickles.verify dlog_check)))"}
+[contract-4] Pre-upgrade interaction correctly rejected.
+[contract-4] === Step 2: Upgrading verification key ===
+[contract-5] Sending transaction...
+[contract-3] Sending transaction...
+[contract-9] Sending transaction...
+[contract-5] Transaction sent. Hash: 5JtvGjuvoGXSwrpPxDG1HHXwdivchCoCnDmJvxo54TvgKjpr5zzF
+[contract-5] Waiting for transaction inclusion in a block...
+[contract-8] Expected failure: Transaction failed with errors:
+[contract-8] - {"statusCode":200,"statusText":"Couldn't send zkApp command: (invalid (Invalid_proof (Pickles.verify dlog_check)))"}
+[contract-8] Pre-upgrade interaction correctly rejected.
+[contract-8] === Step 2: Upgrading verification key ===
+[contract-9] Transaction sent. Hash: 5JtvYSNuYnaVwbdFCYucvo6ecBjv8XiEdF3h8m4ev52FofhLCeSG
+[contract-9] Waiting for transaction inclusion in a block...
+[contract-4] Sending transaction...
+[contract-4] Transaction sent. Hash: 5Jv56YosJALKAwtCXoMeHhuAZwFbtAXzF8FmDeRoY42YtDuVzZXb
+[contract-4] Waiting for transaction inclusion in a block...
+[contract-3] Transaction sent. Hash: 5JuChGt8Hp4XGw8vMm8sQM62FfZ8eUHF36KXGmmfbrFTEDJS6hBJ
+[contract-3] Waiting for transaction inclusion in a block...
+[contract-8] Sending transaction...
+[contract-8] Transaction sent. Hash: 5JujzDwB2vVupTrSarobfRNiwjuD7m8BKCrnAKjLChEhkqcoUJDa
+[contract-8] Waiting for transaction inclusion in a block...
+[contract-7] Sending transaction...
+[contract-7] Expected failure: Transaction failed with errors:
+[contract-7] - {"statusCode":200,"statusText":"Couldn't send zkApp command: (invalid (Invalid_proof (Pickles.verify dlog_check)))"}
+[contract-7] Pre-upgrade interaction correctly rejected.
+[contract-7] === Step 2: Upgrading verification key ===
+[contract-7] Sending transaction...
+[contract-7] Transaction sent. Hash: 5JvBAajtQCmdYWU27u3jk367VTfttRD6BCvcDYqjfxB3udDCtnjs
+[contract-7] Waiting for transaction inclusion in a block...
+[contract-6b] Expected failure: Transaction failed with errors:
+[contract-6b] [[["Update_not_permitted_access"]]]
+[contract-6b] VK upgrade correctly blocked (access: impossible has no fallback).
+[contract-6b] === Step 2: Method call (expecting failure — account still locked) ===
+[contract-6] Transaction included.
+[contract-6] Verification key upgraded.
+[contract-6] === Step 3: Post-upgrade interaction (expecting success) ===
+[contract-5] Transaction included.
+[contract-5] Verification key upgraded (setPermissions: impossible was not a blocker).
+[contract-5] === Step 3: Post-upgrade interaction (expecting success) ===
+[contract-9] Transaction included.
+[contract-9] Verification key upgraded.
+[contract-9] === Step 3: Post-upgrade interaction (expecting success) ===
+[contract-3] Transaction included.
+[contract-3] Verification key upgraded.
+[contract-3] === Step 3: Post-upgrade interaction (expecting success) ===
+[contract-4] Transaction included.
+[contract-4] Verification key upgraded.
+[contract-4] === Step 3: Post-upgrade interaction (expecting success) ===
+[contract-8] Transaction included.
+[contract-8] Verification key upgraded (no fallback needed — proofOrSignature).
+[contract-8] === Step 3: Post-upgrade interaction (expecting success) ===
+[contract-7] Transaction included.
+[contract-7] Verification key upgraded.
+[contract-7] === Step 3: Post-upgrade interaction (expecting success) ===
+[contract-1] Transaction included.
+[contract-1] Verification key upgraded.
+[contract-1] === Step 3: Post-upgrade interaction (expecting success) ===
+[contract-2] Transaction included.
+[contract-2] Verification key upgraded.
+[contract-2] === Step 3: Post-upgrade interaction (expecting success) ===
+[contract-6b] Sending transaction...
+[contract-6b] Expected failure: Transaction failed with errors:
+[contract-6b] - {"statusCode":200,"statusText":"Couldn't send zkApp command: (invalid (Invalid_proof (Pickles.verify dlog_check)))"}
+[contract-6b] Method call correctly rejected (account permanently locked).
+[contract-6b] === Step 3: Verify state unchanged ===
+[contract-6b] State x: 1
+[contract-6b] State unchanged (account is permanently locked as intended).
+[contract-6b] === Migration Summary ===
+[contract-6b]   VK upgrade via signature: blocked (access: impossible has no fallback)
+[contract-6b]   Method call post-hardfork: blocked (account permanently locked)
+[contract-6b]   State preserved: x = 1
+[contract-6b] Negative test passed! access: impossible correctly prevents all interaction.
+[contract-6] Sending transaction...
+[contract-5] Sending transaction...
+[contract-6] Transaction sent. Hash: 5Jv3ixWDVokSanjEPRhSZWayKJGiyvvCdeP2JJz6qjrZx8aBcdme
+[contract-6] Waiting for transaction inclusion in a block...
+[contract-3] Sending transaction...
+[contract-9] Sending transaction...
+[contract-5] Transaction sent. Hash: 5JuLpPdxsXWsrnVZX5Tuzbihirkp93F1ExSnxza8hRamfgs5m3Zf
+[contract-5] Waiting for transaction inclusion in a block...
+[contract-4] Sending transaction...
+[contract-8] Sending transaction...
+[contract-3] Transaction sent. Hash: 5JvNkgKh1mHSGCRVcSKgLdayLmVRgKD8CM224r6tQLgcwPY1dyxd
+[contract-3] Waiting for transaction inclusion in a block...
+[contract-9] Transaction sent. Hash: 5JtjtTVCZVj7PN9ifsU8EYHuo1RsxvWEtFjzdcC2T3bLaNFXVtPQ
+[contract-9] Waiting for transaction inclusion in a block...
+[contract-4] Transaction sent. Hash: 5JuCzw6q616kn8CGKoenkaKDrbdJaUwdf4pNHuNjBjsQdL1HZA6F
+[contract-4] Waiting for transaction inclusion in a block...
+[contract-7] Sending transaction...
+[contract-8] Transaction sent. Hash: 5Jujegg74SgAQa7vMQd4ux1oUoyLQdMJZqAgxs2AfroGea7ptLsn
+[contract-8] Waiting for transaction inclusion in a block...
+[contract-1] Sending transaction...
+[contract-7] Transaction sent. Hash: 5Ju9v96Y8duRxuP3uG6KcV5aew7C1hv6YnE8Xj5tJFFWLYQFL1cg
+[contract-7] Waiting for transaction inclusion in a block...
+[contract-2] Sending transaction...
+[contract-1] Transaction sent. Hash: 5JuZrkwvo1VvZC21avw6qrYcJoU6eiJgETYzPMpmFfkUyF96oSU3
+[contract-1] Waiting for transaction inclusion in a block...
+[contract-2] Transaction sent. Hash: 5Ju5u7WrG2iFXbJvBwPnSTd31DY1Tqf9Lbsh7NaXWvFSDCHcAZ5S
+[contract-2] Waiting for transaction inclusion in a block...
+[contract-6] Transaction included.
+[contract-6] Post-upgrade interaction succeeded.
+[contract-6] === Step 4: Verifying final state ===
+[contract-6] Counter after: 2
+[contract-6] Marker after: 99
+[contract-6] Extra after: 123
+[contract-6] Counter incremented, marker and extra preserved.
+[contract-6] === Migration Summary ===
+[contract-6]   Counter before migration: 1
+[contract-6]   Marker (should be 99): 99
+[contract-6]   Extra (should be 123): 123
+[contract-6]   Pre-upgrade tx (new proof, old VK): rejected as expected
+[contract-6]   VK upgrade via signature (all fallbacks active): success
+[contract-6]   Post-upgrade tx (new proof, new VK): success
+[contract-6]   Counter after: 2
+[contract-6] All migration steps completed successfully!
+[contract-9] Transaction included.
+[contract-9] Post-upgrade interaction succeeded.
+[contract-9] === Step 4: Verifying final root ===
+[contract-1] Transaction included.
+[contract-1] Post-upgrade interaction succeeded.
+[contract-1] === Step 4: Verifying final state ===
+[contract-1] Final state: 200
+[contract-1] State correctly reflects the post-upgrade update.
+[contract-1] === Migration Summary ===
+[contract-1]   State before migration: 42
+[contract-1]   Pre-upgrade tx (new proof, old VK): rejected as expected
+[contract-1]   VK upgrade via signature: success
+[contract-1]   Post-upgrade tx (new proof, new VK): success
+[contract-1]   Final state: 200
+[contract-1] All migration steps completed successfully!
+[contract-2] Transaction included.
+[contract-2] Post-upgrade interaction succeeded.
+[contract-2] === Step 4: Verifying final state ===
+[contract-5] Transaction included.
+[contract-5] Post-upgrade interaction succeeded.
+[contract-5] === Step 4: Verifying final state ===
+[contract-9] Final on-chain root:  18496136716065007785439434336932194066278551282208281296216257302971341406157
+[contract-9] Final off-chain root: 18496136716065007785439434336932194066278551282208281296216257302971341406157
+[contract-9] === Migration Summary ===
+[contract-9]   Rebuilt tree from JSON and confirmed root match
+[contract-9]   Pre-upgrade tx (new proof, old VK): rejected as expected
+[contract-9]   VK upgrade via signature: success
+[contract-9]   Post-upgrade leaf update (new proof, new VK): success
+[contract-9]   Final root: 18496136716065007785439434336932194066278551282208281296216257302971341406157
+[contract-9] All migration steps completed successfully!
+[contract-2] Counter after: 2
+[contract-2] Marker after: 42
+[contract-2] Counter incremented and marker preserved.
+[contract-2] === Migration Summary ===
+[contract-2]   Counter before migration: 1
+[contract-2]   Marker (should be 42): 42
+[contract-2]   Pre-upgrade tx (new proof, old VK): rejected as expected
+[contract-2]   VK upgrade via signature (impossible -> fallback): success
+[contract-2]   Post-upgrade tx (new proof, new VK): success
+[contract-2]   Counter after: 2
+[contract-2] All migration steps completed successfully!
+[contract-8] Transaction included.
+[contract-8] Post-upgrade interaction succeeded.
+[contract-8] === Step 4: Verifying final state ===
+[contract-8] x after: 200
+[contract-8] State correctly updated.
+[contract-8] === Migration Summary ===
+[contract-8]   x before migration: 42
+[contract-8]   Pre-upgrade tx (new proof, old VK): rejected as expected
+[contract-8]   VK upgrade via signature (proofOrSignature, no fallback needed): success
+[contract-8]   Post-upgrade tx (new proof, new VK): success
+[contract-8]   x after: 200
+[contract-8] All migration steps completed successfully!
+[contract-4] Transaction included.
+[contract-4] Post-upgrade interaction succeeded.
+[contract-4] === Step 4: Verifying final state ===
+[contract-4] Counter after: 2
+[contract-4] Marker after: 42
+[contract-4] Counter incremented and marker preserved.
+[contract-4] === Migration Summary ===
+[contract-4]   Counter before migration: 1
+[contract-4]   Marker (should be 42): 42
+[contract-4]   Pre-upgrade tx (new proof, old VK): rejected as expected
+[contract-4]   VK upgrade via signature (impossible + access:proof -> fallback): success
+[contract-4]   Post-upgrade tx (new proof, new VK): success
+[contract-4]   Counter after: 2
+[contract-4] All migration steps completed successfully!
+[contract-3] Transaction included.
+[contract-3] Post-upgrade interaction succeeded.
+[contract-3] === Step 4: Verifying final state ===
+[contract-3] Counter after: 2
+[contract-3] Marker after: 42
+[contract-3] Counter incremented and marker preserved.
+[contract-3] === Migration Summary ===
+[contract-3]   Counter before migration: 1
+[contract-3]   Marker (should be 42): 42
+[contract-3]   Pre-upgrade tx (new proof, old VK): rejected as expected
+[contract-3]   VK upgrade via signature (proof -> fallback): success
+[contract-3]   Post-upgrade tx (new proof, new VK): success
+[contract-3]   Counter after: 2
+[contract-3] All migration steps completed successfully!
+[contract-7] Transaction included.
+[contract-7] Post-upgrade mint succeeded.
+[contract-7] === Step 4: Verifying final state ===
+[contract-7] Total supply after: 1600
+[contract-7] Total supply correctly updated.
+[contract-7] === Migration Summary ===
+[contract-7]   Total supply before migration: 1500
+[contract-7]   Pre-upgrade tx (new proof, old VK): rejected as expected
+[contract-7]   VK upgrade via signature (access: proofOrSignature, no fallback needed): success
+[contract-7]   Post-upgrade mint: success
+[contract-7]   Total supply after: 1600
+[contract-7] All migration steps completed successfully!
+[contract-5] Counter after: 2
+[contract-5] Marker after: 42
+[contract-5] Counter incremented and marker preserved.
+[contract-5] === Migration Summary ===
+[contract-5]   Counter before migration: 1
+[contract-5]   Marker (should be 42): 42
+[contract-5]   Pre-upgrade tx (new proof, old VK): rejected as expected
+[contract-5]   VK upgrade via signature (impossible + setPerms:impossible -> fallback): success
+[contract-5]   Post-upgrade tx (new proof, new VK): success
+[contract-5]   Counter after: 2
+[contract-5] All migration steps completed successfully!
+
+============================================================
+  RESULTS
+============================================================
+
+  Contract      Phase             Status
+  ----------------------------------------
+  contract-6b   migrate-and-test  PASS
+  contract-6    migrate-and-test  PASS
+  contract-1    migrate-and-test  PASS
+  contract-9    migrate-and-test  PASS
+  contract-2    migrate-and-test  PASS
+  contract-8    migrate-and-test  PASS
+  contract-4    migrate-and-test  PASS
+  contract-3    migrate-and-test  PASS
+  contract-7    migrate-and-test  PASS
+  contract-5    migrate-and-test  PASS
+
+  10 passed, 0 failed
+
